@@ -1,0 +1,6 @@
+{
+  "name": "PrismBlock",
+  "description": "A tactile, mobile-first block puzzle PWA with Classic endless play, 10,000 procedural Adventure levels, and Daily Challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

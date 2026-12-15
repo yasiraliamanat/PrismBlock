@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E2B58"/>
+      <stop offset="100%" stop-color="#0B1124"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="rose" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g transform="translate(96, 96)">
+    <!-- L-shaped cluster of beveled prism blocks -->
+    <rect x="12" y="12" width="92" height="92" rx="20" fill="url(#gold)"/>
+    <rect x="20" y="20" width="76" height="22" rx="10" fill="#FFFFFF" opacity="0.32"/>
+
+    <rect x="114" y="12" width="92" height="92" rx="20" fill="url(#mint)"/>
+    <rect x="122" y="20" width="76" height="22" rx="10" fill="#FFFFFF" opacity="0.32"/>
+
+    <rect x="216" y="12" width="92" height="92" rx="20" fill="url(#sky)"/>
+    <rect x="224" y="20" width="76" height="22" rx="10" fill="#FFFFFF" opacity="0.32"/>
+
+    <rect x="12" y="114" width="92" height="92" rx="20" fill="url(#rose)"/>
+    <rect x="20" y="122" width="76" height="22" rx="10" fill="#FFFFFF" opacity="0.32"/>
+
+    <!-- Mascot face block -->
+    <rect x="114" y="114" width="194" height="194" rx="34" fill="url(#gold)"/>
+    <rect x="126" y="126" width="170" height="44" rx="18" fill="#FFFFFF" opacity="0.3"/>
+    <circle cx="176" cy="204" r="16" fill="#0F172A"/>
+    <circle cx="246" cy="204" r="16" fill="#0F172A"/>
+    <circle cx="181" cy="198" r="5" fill="#FFFFFF"/>
+    <circle cx="251" cy="198" r="5" fill="#FFFFFF"/>
+    <path d="M188 242 Q211 264 234 242" fill="none" stroke="#0F172A" stroke-width="12" stroke-linecap="round"/>
+
+    <rect x="12" y="216" width="92" height="92" rx="20" fill="url(#sky)"/>
+    <rect x="20" y="224" width="76" height="22" rx="10" fill="#FFFFFF" opacity="0.32"/>
+  </g>
+</svg>

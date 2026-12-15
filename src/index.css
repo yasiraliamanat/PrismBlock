@@ -1,0 +1,162 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+    --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    touch-action: manipulation;
+    font-family: var(--font-body);
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Safe area padding utilities */
+.pt-safe {
+  padding-top: max(0.5rem, env(safe-area-inset-top));
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Beveled tile polish & keyframe animations (compositor-friendly transform & opacity) */
+@keyframes prism-pop {
+  0% {
+    transform: scale(0.84);
+    opacity: 0.7;
+  }
+  55% {
+    transform: scale(1.07);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes prism-clear-flash {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  40% {
+    transform: scale(1.12);
+    opacity: 0.95;
+  }
+  100% {
+    transform: scale(0.35);
+    opacity: 0;
+  }
+}
+
+@keyframes prism-float-up {
+  0% {
+    transform: translate3d(-50%, 6px, 0) scale(0.86);
+    opacity: 0;
+  }
+  20% {
+    transform: translate3d(-50%, -4px, 0) scale(1.06);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(-50%, -44px, 0) scale(0.98);
+    opacity: 0;
+  }
+}
+
+@keyframes prism-particle {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(var(--tx, 0px), var(--ty, -36px), 0) scale(0.2);
+    opacity: 0;
+  }
+}
+
+@keyframes prism-bob {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes prism-shake {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  20% {
+    transform: translate3d(-3px, 2px, 0);
+  }
+  45% {
+    transform: translate3d(3px, -2px, 0);
+  }
+  70% {
+    transform: translate3d(-2px, 1px, 0);
+  }
+}
+
+.animate-prism-pop {
+  animation: prism-pop 190ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-prism-clear {
+  animation: prism-clear-flash 260ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-prism-float {
+  animation: prism-float-up 850ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-prism-particle {
+  animation: prism-particle 520ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-prism-bob {
+  animation: prism-bob 3.2s ease-in-out infinite;
+}
+
+.animate-prism-shake {
+  animation: prism-shake 220ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-prism-bob,
+  .animate-prism-pop,
+  .animate-prism-clear,
+  .animate-prism-float,
+  .animate-prism-particle,
+  .animate-prism-shake {
+    animation: none !important;
+  }
+}
